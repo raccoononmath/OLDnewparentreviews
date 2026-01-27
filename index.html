@@ -81,6 +81,7 @@
                     <li><a href="/">Home</a></li>
                     <li><a href="/blog-index.html">📚 Survival Guide</a></li>
                     <li><a href="/comparisons-index.html">⚔️ Comparisons</a></li>
+                    <li><a href="/tools/">🛠️ Tools</a></li>
                     <li><a href="/deals.html">🔥 Deals</a></li>
                     <li><a href="/about.html">About</a></li>
                 </ul>
@@ -602,6 +603,44 @@
         </div>
     </section>
 
+    <!-- Free Baby Tools Section -->
+    <section class="tools-section">
+        <div class="container">
+            <h2>🛠️ Free Baby Tools</h2>
+            <p class="section-intro">Quick calculators and checkers for those late-night parenting moments. No signup required.</p>
+            
+            <div class="blog-cards">
+                <a href="/tools/baby-fever-checker.html" class="blog-card">
+                    <div class="blog-icon">🌡️</div>
+                    <h4>Baby Fever Checker</h4>
+                    <p>Know when to call the doctor</p>
+                </a>
+                
+                <a href="/tools/baby-sleep-schedule.html" class="blog-card">
+                    <div class="blog-icon">😴</div>
+                    <h4>Sleep Schedule Generator</h4>
+                    <p>Personalized by age</p>
+                </a>
+                
+                <a href="/tools/congestion-checker.html" class="blog-card">
+                    <div class="blog-icon">😤</div>
+                    <h4>Congestion Checker</h4>
+                    <p>Relief recommendations</p>
+                </a>
+                
+                <a href="/tools/feeding-calculator.html" class="blog-card">
+                    <div class="blog-icon">🍼</div>
+                    <h4>Feeding Calculator</h4>
+                    <p>How much does baby need?</p>
+                </a>
+            </div>
+            
+            <div class="see-all-blog">
+                <a href="/tools/" class="btn-secondary">See All Free Tools →</a>
+            </div>
+        </div>
+    </section>
+
     <!-- Newsletter Signup -->
     <section class="newsletter">
         <div class="container">
@@ -650,6 +689,7 @@
                     <ul>
                         <li><a href="/blog-index.html">Survival Guide</a></li>
                         <li><a href="/comparisons-index.html">Product Comparisons</a></li>
+                        <li><a href="/tools/">Free Tools</a></li>
                         <li><a href="/deals.html">Deals & Sales</a></li>
                         <li><a href="/contact.html">Contact Us</a></li>
                     </ul>
@@ -802,11 +842,11 @@
             let resultsHTML = `
                 <div class="recommendation-card primary">
                     <h4>🌟 Your Top Pick</h4>
-                    <h5><a href="${rec.primary.url}">${rec.primary.name}</a></h5>
+                    <h5><a href="#">${rec.primary.name}</a></h5>
                     <p>${rec.primary.why}</p>
                     <div class="rec-actions">
-                        <a href="${rec.primary.url}" class="btn-review">Read Full Review</a>
-                        <a href="${rec.primary.amazonUrl}" class="btn-buy" target="_blank" rel="nofollow">View on Amazon →</a>
+                        <a href="#" class="btn-review">Read Full Review</a>
+                        <a href="#" class="btn-buy" target="_blank" rel="nofollow">View on Amazon →</a>
                     </div>
                 </div>
             `;
@@ -815,11 +855,11 @@
                 resultsHTML += `
                     <div class="recommendation-card secondary">
                         <h4>💡 Also Recommended</h4>
-                        <h5><a href="${rec.secondary.url}">${rec.secondary.name}</a></h5>
+                        <h5><a href="#">${rec.secondary.name}</a></h5>
                         <p>${rec.secondary.why}</p>
                         <div class="rec-actions">
-                            <a href="${rec.secondary.url}" class="btn-review">Read Review</a>
-                            <a href="${rec.secondary.amazonUrl}" class="btn-buy" target="_blank" rel="nofollow">View on Amazon →</a>
+                            <a href="#" class="btn-review">Read Review</a>
+                            <a href="#" class="btn-buy" target="_blank" rel="nofollow">View on Amazon →</a>
                         </div>
                     </div>
                 `;

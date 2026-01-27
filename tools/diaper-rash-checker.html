@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free diaper rash severity checker. Assess your baby&#39;s diaper rash and get treatment recommendations. Know when to treat at home vs. when to see a doctor.">
+    <meta name="keywords" content="diaper rash, severe diaper rash, diaper rash treatment, baby rash, yeast diaper rash, diaper rash home remedy, when to see doctor diaper rash">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Diaper Rash Severity Checker - Treatment Guide">
+    <meta property="og:description" content="Assess your baby&#39;s diaper rash severity and get treatment recommendations.">
+    <meta property="og:url" content="https://newparentreviews.com/tools/diaper-rash-checker.html">
+    <meta property="og:type" content="website">
+
+    <title>Diaper Rash Severity Checker - When to Worry | New Parent Reviews</title>
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="canonical" href="https://newparentreviews.com/tools/diaper-rash-checker.html">
+
+    <!-- Google Analytics -->
+    <script async="" src="./Diaper Rash Severity Checker - When to Worry _ New Parent Reviews_files/js"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-TZV8W9VS35');
+    </script>
+
+    <style>
+        .tool-container { max-width: 700px; margin: 0 auto; padding: 2rem; }
+        .tool-header { text-align: center; margin-bottom: 2rem; }
+        .tool-header h1 { font-size: 2rem; color: #333; }
+        .checker-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .question-group {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+        .question-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+        .option-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 0.75rem;
+        }
+        .option-card {
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        .option-card:hover { border-color: #667eea; background: #f8f9ff; }
+        .option-card.selected { border-color: #667eea; background: #667eea; color: white; }
+        .option-card .icon { font-size: 1.5rem; margin-bottom: 0.25rem; }
+        .option-card .text { font-size: 0.9rem; }
+        .check-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        .result-box {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            border-radius: 12px;
+            display: none;
+        }
+        .result-box.show { display: block; }
+        .result-box.mild { background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); color: white; }
+        .result-box.moderate { background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%); color: white; }
+        .result-box.severe { background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%); color: white; }
+        .result-box h3 { margin-bottom: 1rem; }
+        .result-box ul { margin: 1rem 0; padding-left: 1.5rem; }
+        .result-box li { margin-bottom: 0.5rem; }
+        .treatment-steps {
+            background: rgba(255,255,255,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+        .treatment-steps h4 { margin-bottom: 0.75rem; }
+        .treatment-steps ol { margin: 0; padding-left: 1.5rem; }
+        .product-rec {
+            background: rgba(255,255,255,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+        .product-rec a { color: white; text-decoration: underline; }
+        .disclaimer-box {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+        .faq-section { margin-top: 3rem; }
+        .faq-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .faq-item h3 { font-size: 1.1rem; color: #333; margin-bottom: 0.5rem; }
+        .faq-item p { color: #666; line-height: 1.6; }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1rem;
+            color: #667eea;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Disclosure Banner -->
+    <div class="disclosure-banner">
+        <div class="container">
+            <p><strong>Medical Disclaimer:</strong> This tool provides general guidance only. Always consult your pediatrician if you're concerned. <a href="https://newparentreviews.com/legal/disclaimer">Read full disclaimer</a>.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="https://newparentreviews.com/" style="color: inherit; text-decoration: none;">New Parent Reviews</a></h1>
+                <p class="tagline">Real Reviews from Real Parents</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="https://newparentreviews.com/">Home</a></li>
+                    <li><a href="https://newparentreviews.com/blog-index">Survival Guide</a></li>
+                    <li><a href="https://newparentreviews.com/comparisons-index">Comparisons</a></li>
+                    <li><a href="https://newparentreviews.com/tools/" class="active">Tools</a></li>
+                    <li><a href="https://newparentreviews.com/about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="tool-container">
+        <a href="https://newparentreviews.com/tools/" class="back-link">← Back to All Tools</a>
+
+        <div class="tool-header">
+            <h1>Diaper Rash Severity Checker</h1>
+            <p>Describe the rash to get treatment recommendations</p>
+        </div>
+
+        <div class="checker-form">
+            <div class="question-group">
+                <label>What does the rash look like?</label>
+                <div class="option-cards" data-question="appearance">
+                    <div class="option-card" data-value="pink">
+                        <div class="icon">🩷</div>
+                        <div class="text">Light pink</div>
+                    </div>
+                    <div class="option-card" data-value="red">
+                        <div class="icon">🔴</div>
+                        <div class="text">Bright red</div>
+                    </div>
+                    <div class="option-card" data-value="bumps">
+                        <div class="icon">🔘</div>
+                        <div class="text">Red with bumps</div>
+                    </div>
+                    <div class="option-card" data-value="raw">
+                        <div class="icon">⚠️</div>
+                        <div class="text">Raw/bleeding</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <label>Where is the rash located?</label>
+                <div class="option-cards" data-question="location">
+                    <div class="option-card" data-value="bottom">
+                        <div class="icon">🍑</div>
+                        <div class="text">Bottom only</div>
+                    </div>
+                    <div class="option-card" data-value="creases">
+                        <div class="icon">📍</div>
+                        <div class="text">In skin folds</div>
+                    </div>
+                    <div class="option-card" data-value="genitals">
+                        <div class="icon">⭕</div>
+                        <div class="text">Genital area</div>
+                    </div>
+                    <div class="option-card" data-value="widespread">
+                        <div class="icon">🔲</div>
+                        <div class="text">Widespread</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <label>How long has it been present?</label>
+                <div class="option-cards" data-question="duration">
+                    <div class="option-card" data-value="1-2days">
+                        <div class="icon">1️⃣</div>
+                        <div class="text">1-2 days</div>
+                    </div>
+                    <div class="option-card" data-value="3-5days">
+                        <div class="icon">3️⃣</div>
+                        <div class="text">3-5 days</div>
+                    </div>
+                    <div class="option-card" data-value="week+">
+                        <div class="icon">7️⃣</div>
+                        <div class="text">Week or more</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <label>Any additional symptoms?</label>
+                <div class="option-cards multi" data-question="symptoms">
+                    <div class="option-card" data-value="fever">
+                        <div class="icon">🌡️</div>
+                        <div class="text">Fever</div>
+                    </div>
+                    <div class="option-card" data-value="pus">
+                        <div class="icon">💧</div>
+                        <div class="text">Pus or oozing</div>
+                    </div>
+                    <div class="option-card" data-value="spreading">
+                        <div class="icon">↔️</div>
+                        <div class="text">Spreading beyond diaper</div>
+                    </div>
+                    <div class="option-card" data-value="none">
+                        <div class="icon">✓</div>
+                        <div class="text">None</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="check-btn" onclick="checkRash()">Get Treatment Recommendations</button>
+
+            <div id="result" class="result-box"></div>
+
+            <div class="disclaimer-box">
+                <strong>Important:</strong> This tool cannot diagnose medical conditions. If you're unsure or the rash doesn't improve within 2-3 days of treatment, please consult your pediatrician.
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <h2>Diaper Rash FAQs</h2>
+
+            <div class="faq-item">
+                <h3>What causes diaper rash?</h3>
+                <p>The most common cause is prolonged contact with wet or soiled diapers. Other causes include: friction, sensitive skin, new foods, antibiotics (in baby or breastfeeding mom), or yeast/bacterial infection.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I know if it's a yeast diaper rash?</h3>
+                <p>Yeast rashes typically have: bright red color, defined edges, satellite spots (small red dots outside the main rash), and don't improve with regular diaper cream. They're often found in skin folds. Yeast rashes need antifungal treatment.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What's the best diaper cream?</h3>
+                <p>For prevention, zinc oxide creams (like Desitin or Boudreaux's) work well. For mild rashes, petroleum jelly (Aquaphor, Vaseline) can help. For persistent rashes, thicker zinc oxide paste provides a stronger barrier. See our <a href="https://newparentreviews.com/comparisons/aquaphor-vs-desitin.html">Aquaphor vs Desitin comparison</a>.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>When should I see a doctor for diaper rash?</h3>
+                <p>See your pediatrician if: the rash has open sores, pus, or bleeding; spreads beyond the diaper area; is accompanied by fever; doesn't improve after 2-3 days of home treatment; or if you suspect a yeast infection.</p>
+            </div>
+        </section>
+
+        <!-- Product Recommendations -->
+        <section style="margin-top: 3rem; background: #f8f9fa; padding: 2rem; border-radius: 12px;">
+            <h2>Diaper Care Products We Recommend</h2>
+            <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+                <a href="https://newparentreviews.com/blog/severe-diaper-rash-treatment.html" style="display: flex; gap: 1rem; padding: 1rem; background: white; border-radius: 8px; text-decoration: none; color: inherit;">
+                    <span style="font-size: 2rem;">📖</span>
+                    <div>
+                        <strong>Severe Diaper Rash Treatment Guide</strong>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Our complete 48-hour treatment plan for stubborn diaper rash.</p>
+                    </div>
+                </a>
+                <a href="https://newparentreviews.com/comparisons/aquaphor-vs-desitin.html" style="display: flex; gap: 1rem; padding: 1rem; background: white; border-radius: 8px; text-decoration: none; color: inherit;">
+                    <span style="font-size: 2rem;">⚔️</span>
+                    <div>
+                        <strong>Aquaphor vs Desitin Comparison</strong>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Which diaper cream is best for your situation?</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>New Parent Reviews</h4>
+                    <p>Honest reviews from real parents.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Free Tools</h4>
+                    <ul>
+                        <li><a href="https://newparentreviews.com/tools/diaper-rash-checker">Diaper Rash Checker</a></li>
+                        <li><a href="https://newparentreviews.com/tools/baby-fever-checker">Fever Checker</a></li>
+                        <li><a href="https://newparentreviews.com/tools/feeding-calculator">Feeding Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="https://newparentreviews.com/legal/disclosure">Affiliate Disclosure</a></li>
+                        <li><a href="https://newparentreviews.com/legal/disclaimer">Medical Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 New Parent Reviews. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Handle option card selection
+        document.querySelectorAll('.option-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const group = this.closest('.option-cards');
+                const isMulti = group.classList.contains('multi');
+
+                if (!isMulti) {
+                    group.querySelectorAll('.option-card').forEach(c => c.classList.remove('selected'));
+                }
+                this.classList.toggle('selected');
+
+                // Special handling for "none" option
+                if (isMulti && this.dataset.value === 'none') {
+                    group.querySelectorAll('.option-card').forEach(c => {
+                        if (c.dataset.value !== 'none') c.classList.remove('selected');
+                    });
+                } else if (isMulti) {
+                    group.querySelector('[data-value="none"]')?.classList.remove('selected');
+                }
+            });
+        });
+
+        function getAnswer(question) {
+            const group = document.querySelector(`[data-question="${question}"]`);
+            const selected = group?.querySelector('.selected');
+            return selected?.dataset.value || null;
+        }
+
+        function getMultiAnswers(question) {
+            const group = document.querySelector(`[data-question="${question}"]`);
+            const selected = group?.querySelectorAll('.selected');
+            return Array.from(selected || []).map(el => el.dataset.value);
+        }
+
+        function checkRash() {
+            const appearance = getAnswer('appearance');
+            const location = getAnswer('location');
+            const duration = getAnswer('duration');
+            const symptoms = getMultiAnswers('symptoms');
+
+            if (!appearance || !location || !duration) {
+                alert('Please answer all questions');
+                return;
+            }
+
+            const resultBox = document.getElementById('result');
+            let severity = 'mild';
+            let result = '';
+
+            // Determine severity
+            const hasFever = symptoms.includes('fever');
+            const hasPus = symptoms.includes('pus');
+            const isSpreading = symptoms.includes('spreading');
+
+            // Severe cases
+            if (hasFever || hasPus || appearance === 'raw' || isSpreading) {
+                severity = 'severe';
+                result = `
+                    <h3>See Your Pediatrician</h3>
+                    <p>Based on your answers, this rash may need professional evaluation.</p>
+                    <ul>
+                        ${hasFever ? '<li>Fever with a rash can indicate infection</li>' : ''}
+                        ${hasPus ? '<li>Pus or oozing suggests possible bacterial infection</li>' : ''}
+                        ${appearance === 'raw' ? '<li>Raw or bleeding skin needs medical attention</li>' : ''}
+                        ${isSpreading ? '<li>Spreading beyond diaper area needs evaluation</li>' : ''}
+                        <li>Call your pediatrician today or visit urgent care</li>
+                    </ul>
+                    <div class="treatment-steps">
+                        <h4>While You Wait:</h4>
+                        <ol>
+                            <li>Change diapers very frequently</li>
+                            <li>Let baby go diaper-free when possible</li>
+                            <li>Gently clean with water only (no wipes)</li>
+                            <li>Apply thick zinc oxide cream as barrier</li>
+                        </ol>
+                    </div>
+                `;
+            }
+            // Moderate - likely yeast or persistent
+            else if (location === 'creases' || duration === 'week+' || appearance === 'bumps') {
+                severity = 'moderate';
+                let possibleYeast = location === 'creases' || appearance === 'bumps';
+
+                result = `
+                    <h3>${possibleYeast ? 'Possible Yeast Rash' : 'Persistent Rash'} - May Need Treatment</h3>
+                    <p>${possibleYeast ? 'Rash in skin folds with bumps often indicates yeast. This needs antifungal treatment.' : 'A rash lasting more than a week that hasn\'t improved needs different treatment.'}</p>
+                    <ul>
+                        ${possibleYeast ? '<li>Look for bright red color with satellite spots</li>' : ''}
+                        <li>Over-the-counter antifungal creams (clotrimazole, miconazole) may help</li>
+                        <li>Contact your pediatrician if no improvement in 2-3 days</li>
+                        <li>They may prescribe stronger antifungal or combination cream</li>
+                    </ul>
+                    <div class="treatment-steps">
+                        <h4>Treatment Steps:</h4>
+                        <ol>
+                            <li>Apply antifungal cream (Lotrimin) to affected area</li>
+                            <li>Let dry, then apply zinc oxide cream on top</li>
+                            <li>Change diapers every 2 hours during the day</li>
+                            <li>Let baby have diaper-free time daily</li>
+                            <li>Use warm water to clean (avoid wipes if irritated)</li>
+                        </ol>
+                    </div>
+                    <div class="product-rec">
+                        <strong>Read our guide:</strong> <a href="/blog/severe-diaper-rash-treatment.html">48-Hour Diaper Rash Treatment Plan</a>
+                    </div>
+                `;
+            }
+            // Mild - standard home treatment
+            else {
+                severity = 'mild';
+                result = `
+                    <h3>Mild Rash - Treatable at Home</h3>
+                    <p>This appears to be a common diaper rash that should respond well to home treatment.</p>
+                    <div class="treatment-steps">
+                        <h4>Treatment Steps:</h4>
+                        <ol>
+                            <li><strong>Change frequently:</strong> Every 2-3 hours during day</li>
+                            <li><strong>Clean gently:</strong> Use warm water, pat dry (don't rub)</li>
+                            <li><strong>Air out:</strong> Let baby go diaper-free for 10-15 min several times daily</li>
+                            <li><strong>Apply barrier cream:</strong> Thick layer of zinc oxide (Desitin, Boudreaux's) or Aquaphor</li>
+                            <li><strong>Consider diaper size:</strong> Too tight = more friction</li>
+                        </ol>
+                    </div>
+                    <ul>
+                        <li>Should improve within 2-3 days with proper care</li>
+                        <li>If not improving, it may be yeast - try antifungal cream</li>
+                        <li>Watch for worsening or spread</li>
+                    </ul>
+                    <div class="product-rec">
+                        <strong>Which cream to use?</strong> <a href="/comparisons/aquaphor-vs-desitin.html">See our Aquaphor vs Desitin comparison</a>
+                    </div>
+                `;
+            }
+
+            resultBox.innerHTML = result;
+            resultBox.className = 'result-box show ' + severity;
+            resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // Track
+            if (typeof gtag === 'function') {
+                gtag('event', 'rash_check', {
+                    'event_category': 'Tools',
+                    'event_label': severity
+                });
+            }
+        }
+    </script>
+
+
+</body><div id="aura-auto-fill" style="display: contents;"><template shadowrootmode="closed"><link rel="stylesheet" href="chrome-extension://fjbgpaheigpmkbdkdfghmkbnkpeofmhh/css/main-app-content/style.css"></template></div><div id="aura-content" style="display: contents;"><template shadowrootmode="closed"><link rel="stylesheet" href="chrome-extension://fjbgpaheigpmkbdkdfghmkbnkpeofmhh/css/main-app-content/style.css"><div id="drag-and-drop-overlay"></div><section class="main-layout"><div id="drag-and-drop-value-wrapper"></div></section></template></div></html>
